@@ -100,6 +100,8 @@ input {
     color: #fff;
     margin-top: 75px;
 }
+/* app-list */
+
 .app-list {
     direction: flex;
     justify-content: center;
@@ -113,13 +115,19 @@ input {
     align-items: center;
     font-size: 20px;
 }
-.list {
+.lists {
     justify-content: center;
     align-items: center;
     display: flex;
-    gap: 89px;
-    padding: 40px;
+    gap: 90px;
 }
+.list {
+    display: flex;
+    gap: 90px;
+}
+
+/* Sound */
+
 .sound {
     display: flex;
     padding: 80px 140px;
@@ -135,14 +143,30 @@ input {
 }
 .sound-row {
     display: flex;
-    margin-top: 50px;
+    margin-top: 30px;
     flex-direction: column;
 }
-.row ul{
+.row {
     display: flex;
-    gap:150px;
+    padding: 15px 5px;
+    gap: 50px;
 }
-
+.row-name {
+    width: 189px;
+}
+.name-detail {
+    width: 251px;
+}
+.row-button {
+    display: flex;
+    gap: 20px;
+}
+button {
+    border: none;
+    background: transparent;
+    cursor: pointer;
+}
+/* Category */
 .category {
     display: flex;
     padding: 80px 140px;
@@ -151,30 +175,30 @@ input {
 .card-container {
     display: flex;
     gap: 25px;
+    padding: 16px 0px;
 }
 .container-down {
-    position: relative; /* İçindəki 'absolute' elementlər üçün istinad nöqtəsi olur */
-    width: 157px;       /* Şəklin eni */
-    height: 117px;      /* Şəklin hündürlüyü */
-    border-radius: 15px; /* Künclərin yumşaldılması */
-    overflow: hidden;    /* Şəklin künclərdən kənara çıxmaması üçün */
+    position: relative;
+    width: 157px;       
+    height: 117px;      
+    border-radius: 8px;
+    overflow: hidden;
 }
 .card-image {
     width: 100%;
     height: 100%;
-/* object-fit: cover;   Şəkil qutunu tam doldursun deyə */
     display: block;
 }
 .overlay-text {
-    position: absolute;  /* Qutu içində sərbəst hərəkət */
-    top: 50%;            /* Yuxarıdan 50% məsafə */
-    left: 50%;           /* Soldan 50% məsafə */
-    transform: translate(-50%, -50%); /* Tam mərkəzə oturtmaq üçün riyazi düzəliş */
-    font-size:18px;
+    position: absolute;  
+    top: 50%;            
+    left: 50%;           
+    transform: translate(-50%, -50%);
     font-family: Arial, sans-serif;
     text-align: center;
-    width: 112px;
+    width: 120px;
 }
+/* Whyus */
 .whyus {
     display: flex;
     padding: 80px 100px;
@@ -219,7 +243,7 @@ input {
 .whyus-right img {
     margin-bottom: 15px;
 }
-
+/* Download */
 .download {
     display: flex;
     flex-direction: column;
@@ -257,6 +281,16 @@ input {
     padding: 26px 80px;
     width: 390px;
 }
+.box {
+    transition: 0.3s;
+  }
+  
+  .box:hover {
+    transform: scale(1.2);
+    background: #1B4BFF;
+    ;
+  }
+  
 .download-box button {
     padding: 10px 20px;
     border-radius: 8px;
@@ -264,13 +298,14 @@ input {
     border-color: #fff;
     color: #fff;
 }
-/* COMMENTS */
+/* Comments */
 .comments {
     display: flex;
     padding: 60px;
     justify-content: center;
     align-items: center;
-
+    flex-direction: column;
+    gap: 50px;
 }
 .comments-text {
     text-align: center;
@@ -280,4 +315,17 @@ input {
     font-size: 14px;
     line-height: 14px;
     margin-bottom: 20px;
+}
+.comment-card {
+    display: flex;
+    gap: 30px;
+}
+.card-1 {
+    display: flex;
+    flex-direction: column;
+    align: center;
+}
+.card-1 h3 {
+    width: 315px;
+    text-align:center
 }
