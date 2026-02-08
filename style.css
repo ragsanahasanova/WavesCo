@@ -20,13 +20,20 @@ header {
     align-items: center;
     padding: 23px 100px;
 }
-nav ul {
+.nav { 
+    display:flex ;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+.nav ul {
     display: flex;
-    gap: 36px;
+    gap: 40px;
 }
-nav ul li a { 
-    color: #fff;
+.nav ul li a { 
+    color: #FFFFFF;
 }
+
 .logo h1 {
     color: #fff;
 }
@@ -35,10 +42,11 @@ nav ul li a {
 }
 .login button {
     background-color: #0432DF;
-    padding: 10px 20px;
+    padding: 15px 20px;
     border-radius: 8px;
     border: none;
     color: #fff;
+    font-size: 14px;
 }
 .header-text {
     display: flex;
@@ -121,6 +129,11 @@ input {
     display: flex;
     gap: 90px;
 }
+.app {
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+}
 .list {
     display: flex;
     gap: 90px;
@@ -134,17 +147,27 @@ input {
     flex-direction: column;
     gap: 14px;
 }
-.sound-category ul {
+.sound ul {
     display: flex;
     gap: 30px;
 }
-.sound-category ul li a {
+.category-list a {
+    display: inline-block;
     color: #4C526A;
+}
+.category-list a:hover {
+    text-decoration: underline;
+    color: #000;
+    transform: scale(1.1);
 }
 .sound-row {
     display: flex;
     margin-top: 30px;
     flex-direction: column;
+}
+.sound-category {
+    display: flex;
+    gap: 485px;
 }
 .row {
     display: flex;
@@ -161,10 +184,14 @@ input {
     display: flex;
     gap: 20px;
 }
-button {
+.sound button {
     border: none;
     background: transparent;
     cursor: pointer;
+}
+.see-all a {
+    color: #0432DF;
+    text-decoration: underline;
 }
 /* Category */
 .category {
@@ -272,25 +299,23 @@ button {
 .download-box {
     display: flex;
     justify-content: center;
-    gap: 100px;
+    gap: 40px;
 }
 .box {
     border-radius: 20px;
-    border-style:double;
+    border: 1px solid;
     border-color: #fff;
-    padding: 26px 80px;
+    padding: 26px 30px;
     width: 390px;
 }
 .box {
     transition: 0.3s;
-  }
+}
   
-  .box:hover {
-    transform: scale(1.2);
+.box:hover {
     background: #1B4BFF;
-    ;
-  }
-  
+    border: none;
+}
 .download-box button {
     padding: 10px 20px;
     border-radius: 8px;
@@ -314,7 +339,19 @@ button {
     color: #F59E00;
     font-size: 14px;
     line-height: 14px;
-    margin-bottom: 20px;
+}
+.comment-card h3 {
+    color: #4C526A;
+    font-size: 14px;
+    line-height: 172%;
+    width: 240px;
+}
+.comment-card h1 {
+    font-size: 18px;
+}
+.comment-card p {
+    color: #ACAFB8;
+    margin-top: 10px;
 }
 .comment-card {
     display: flex;
@@ -323,9 +360,42 @@ button {
 .card-1 {
     display: flex;
     flex-direction: column;
-    align: center;
+    align-items: center;   
+    text-align: center;     
+    max-width: 500px;
+    margin: 0 auto;
+    border: 1px solid #eee;
+    padding: 30px;
 }
-.card-1 h3 {
-    width: 315px;
-    text-align:center
+/* Footer */
+footer {
+    background: #020D37;
+    padding: 51px 100px;
+    display: flex;
+    gap: 200px;
+}
+.left-box {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+footer h1 {
+    margin-bottom: 20px;
+    color: #fff;
+    font-size: 18px;
+}
+footer p {
+    color: #ACAFB8;
+    line-height: 200%;
+    font-size: 16px;
+    width: 290px;
+}
+.middle-box {
+    display: flex;
+    gap: 200px;
+}
+footer a {
+    color: #ACAFB8;
+    line-height: 220%;
+    font-size: 16px;
 }
