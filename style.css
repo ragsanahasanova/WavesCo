@@ -300,21 +300,29 @@ input {
     display: flex;
     justify-content: center;
     gap: 40px;
+    height: 345px;
+    width: 350x;
 }
 .box {
-    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    border-radius: 8px;
     border: 1px solid;
     border-color: #fff;
     padding: 26px 30px;
-    width: 390px;
+    width: 300px;
+    gap: 30px;
 }
 .box {
     transition: 0.3s;
 }
-  
 .box:hover {
     background: #1B4BFF;
     border: none;
+}
+.box:hover button {
+    background: #fff;
+    color: #0432DF;
 }
 .download-box button {
     padding: 10px 20px;
